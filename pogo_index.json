@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-21T14:50:50Z",
+  "generated": "2026-12-02T03:18:41Z",
   "sourceHashes": {
     "gm": "5c947ac64d1de8859bea1b3bf044609d74b6e8429d53f8cb1aa30a72a46dce84",
     "little": "da6d8eddc987d120709d77bdb3eb96df247897bd80f2cb704a5a292368fb3c4f",
-    "great": "5a77353e0b7c9f479a916e517217e8535ac410b87e403c75918e2220e65bc56a",
-    "ultra": "4c2fb12f0ab7e9786aa41765997a7bf5a5bb1f6bf9b2c5a55878320e1dfc03a6",
-    "master": "1414656157f1d62d773055811d06cf029808cadfcd8eea415366ee10da7d5589"
+    "great": "f6bda85aaa971fed782356a0dab63941bdca73b14f1178c6f7648ed122c9f03a",
+    "ultra": "1f32fb01039737869f3c1d9bf05e22546e67e0c989ea52acacc2ccc765de1344",
+    "master": "0965d3f2b3562427db1a46cc4d70227fa252b00593dc23ae2b164aa0d3146843"
   },
   "files": {
     "core": {
       "url": "pogo_core.json",
-      "sha256": "3b1b5226deb72f7b3581b10f02e0867a72d58962b3b7b858eb8f8c67d27b8fa5",
+      "sha256": "0e1e44eb05936efe95909c849db29ddd37d1e829f0c8e1e49fa59f6c480865c4",
       "sizeBytes": 342931
     },
     "moves": {
       "url": "pogo_moves.json",
-      "sha256": "e84ede9b4466acf101461892fb31a925dbd04a69b70a05561700559e99b1c343",
+      "sha256": "b673f185b088cd2d3f397300d1af1120d29b20df9721c199d75b9bc0cbd2871d",
       "sizeBytes": 39815
     },
     "rankings": {
       "url": "pogo_meta_rankings.json",
-      "sha256": "3035b3c94a8ade2698f09e6d5aef5f299a5e018ec45e2f97f614399ff152c466",
-      "sizeBytes": 275146
+      "sha256": "5b655c7fbc6f4bfcf7f43b29b1c333869f2045c51cc337859c298ec67b91cbca",
+      "sizeBytes": 275103
     }
   }
 }
